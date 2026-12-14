@@ -1,0 +1,10 @@
+{
+  "checkpoint": "best.pth",
+  "sha256": "1813052b94bab1cfad3f092ac95fe97d11d776bbe98355b28248acd16c1dc72b",
+  "epoch": 39,
+  "validation_accuracy_pct": 83.74,
+  "test_accuracy_pct": 82.6,
+  "test_loss": 0.5139285961151123,
+  "correct": 8260,
+  "total": 10000
+}

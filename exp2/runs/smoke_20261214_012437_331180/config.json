@@ -1,0 +1,14 @@
+{
+  "smoke": true,
+  "seed": 42,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs": 2,
+  "optimizer": "Adam",
+  "patience": 0,
+  "dropout": 0.5,
+  "precision": "FP32",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "11.8"
+}

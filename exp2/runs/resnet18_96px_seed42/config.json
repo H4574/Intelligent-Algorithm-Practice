@@ -1,0 +1,17 @@
+{
+  "model": "ResNet18",
+  "weights": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "image_size": 96,
+  "precision": "FP32",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "11.8",
+  "epochs": 10,
+  "seed": 42,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "body_lr": 0.0001,
+  "head_lr": 0.001,
+  "scheduler": "CosineAnnealingLR",
+  "T_max": 10
+}

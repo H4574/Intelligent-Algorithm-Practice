@@ -1,0 +1,16 @@
+{
+  "source": "baseline_20261214_013658_609936",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "11.8",
+  "smoke": false,
+  "batch_size": 128,
+  "train_size": 45000,
+  "validation_size": 5000,
+  "epochs": [
+    21,
+    24
+  ],
+  "validation_precision": "FP32",
+  "tf32": false
+}

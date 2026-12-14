@@ -1,0 +1,20 @@
+{
+  "smoke": false,
+  "seed": 42,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs": 40,
+  "optimizer": "Adam",
+  "patience": 0,
+  "dropout": 0.5,
+  "precision": "FP32",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "11.8",
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "T_max": 19,
+  "source": "baseline_20261214_013658_609936",
+  "control": "epoch40_from_20261214_013658_609936",
+  "start_epoch": 21
+}
